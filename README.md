@@ -1,5 +1,5 @@
 <p align="center" style="text-align:center">
-  <a href="https://www.rezzt.dev"><img style="display:inline-block; margin:0; vertical-align:middle" src="resources/rezzt-symbol.ico" width="11%" alt="rezzt"></a>&nbsp;&nbsp;&nbsp;&nbsp;<img style="display:inline-block; margin:0; vertical-align:middle" src="resources/banner.svg" width="65%" alt="juan garcia cazallas, developer from ciudad real, spain">
+  <a href="https://www.rezzt.dev"><img style="display:inline-block; margin:0; vertical-align:middle" align="middle" src="resources/rezzt-symbol.ico" width="11%" alt="rezzt"></a>&nbsp;&nbsp;&nbsp;&nbsp;<img style="display:inline-block; margin:0; vertical-align:middle" align="middle" src="resources/banner.svg" width="65%" alt="juan garcia cazallas, developer from ciudad real, spain">
 </p>
 
 <p align="center">
@@ -12,7 +12,6 @@
   i enjoy turning ideas into reality with applications that are simple to use.<br>
   you can find more about my projects and interests at <a href="https://www.rezzt.dev">rezzt.dev</a>.
 </p>
-
 
 <h2 align="center">SKILLS & TECHNOLOGIES</h2>
 
